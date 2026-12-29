@@ -1,0 +1,22 @@
+# Local data and generated reports
+*.xlsx
+*.xls
+*.csv
+*.parquet
+data/
+results/
+
+# Environments and notebook state
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.env.*
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
